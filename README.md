@@ -2,13 +2,13 @@
 
 Welcome to my Machine Learning repository!
 
-This repository contains my hands-on learning journey in Machine Learning, including practical implementations of algorithms, experiments, and projects using Python.
+This repository documents my hands-on learning journey in Machine Learning through algorithm implementations, experiments, and practical applications using Python.
 
 ## About This Repository
 
-The purpose of this repository is to develop a strong understanding of Machine Learning concepts through practical implementation and real-world datasets.
+The objective of this repository is to build a strong foundation in Machine Learning by understanding algorithms, implementing them, and evaluating their performance on real-world datasets.
 
-It will be regularly updated as I explore and implement different Machine Learning algorithms and techniques.
+Each implementation focuses on understanding the underlying concepts, mathematical intuition, practical coding, and model evaluation.
 
 ## Technologies & Libraries
 
@@ -20,50 +20,73 @@ It will be regularly updated as I explore and implement different Machine Learni
 - Scikit-learn
 - Jupyter Notebook
 
-## Projects
+## Projects & Implementations
 
-| No. | Project | Algorithm | Status |
+| No. | Algorithm | Type | Status |
 |---|---|---|---|
-| 01 | Linear Regression | Linear Regression | Completed |
-| 02 | Logistic Regression | Logistic Regression | Upcoming |
-| 03 | Decision Tree | Decision Tree | Upcoming |
-| 04 | K-Nearest Neighbors | KNN | Upcoming |
+| 01 | Linear Regression | Supervised Learning - Regression | Completed |
+| 02 | Logistic Regression | Supervised Learning - Classification | In Progress |
+| 03 | Decision Tree | Supervised Learning - Classification | Planned |
+| 04 | K-Nearest Neighbors (KNN) | Supervised Learning - Classification | Planned |
+| 05 | Random Forest | Ensemble Learning | Planned |
+| 06 | Support Vector Machine (SVM) | Supervised Learning - Classification | Planned |
+| 07 | K-Means Clustering | Unsupervised Learning | Planned |
 
-## Topics Covered
+## Implementations
+
+### 01. Linear Regression
+
+- Understanding Linear Regression
+- Model implementation using Scikit-learn
+- Prediction and model evaluation
+
+### 02. Logistic Regression
+
+**Dataset:** Breast Cancer Wisconsin (Diagnostic)
+
+**Concepts covered:**
+- Binary Classification
+- Sigmoid Function
+- Feature Scaling
+- Confusion Matrix
+- Accuracy, Precision, Recall and F1-score
+- ROC Curve and AUC Score
+
+**Dataset Source:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic)
+
+## Topics I'm Exploring
 
 - Data Preprocessing
 - Exploratory Data Analysis (EDA)
-- Regression Algorithms
-- Classification Algorithms
-- Clustering Algorithms
-- Model Evaluation
+- Regression and Classification
+- Supervised and Unsupervised Learning
 - Feature Engineering
+- Model Evaluation
+- Ensemble Learning
+- Model Optimization
 
 ## Repository Structure
 
 ```text
-machine-learning/
+Machine_Learning/
 │
-├── 01_Linear_Regression/
-│   └── linear_regression.ipynb
-│
-├── 02_Logistic_Regression/
-│
-├── 03_Decision_Tree/
-│
-├── 04_KNN/
+├── linear-regression.ipynb
+├── logistic_Regression.ipynb
 │
 └── README.md
 ```
 
+Additional notebooks and organized folders will be added as the repository grows.
+
 ## Learning Goals
 
-- Understand fundamental Machine Learning algorithms.
-- Gain practical experience with Python and ML libraries.
-- Work with real-world datasets.
-- Build projects and improve model performance.
-- Develop skills for Data Science and Machine Learning roles.
+- Develop a strong understanding of Machine Learning algorithms.
+- Improve Python programming and problem-solving skills.
+- Gain practical experience with real-world datasets.
+- Understand model evaluation and optimization techniques.
+- Build practical Machine Learning projects.
+- Prepare for Data Science and Machine Learning internships.
 
 ---
 
-**This repository is a continuous work in progress.**
+**This repository is a continuous learning journey. New implementations and experiments will be added as I progress.**
